@@ -1,0 +1,112 @@
+{
+  "event": "t0_blind_poly0_full_coordinate_numeric_certificate_1127",
+  "date": "2026-11-27",
+  "poly": 0,
+  "mode": "public_inputs_only_no_truth_early_stop",
+  "private_key_read": false,
+  "existing_t0_candidate_used": false,
+  "allowed_inputs": [
+    "cache_full_public.npz",
+    "ml_dsa_pk.bin",
+    "frozen 1250000-row public LP checkpoint"
+  ],
+  "forbidden_inputs": [
+    "ml_dsa_sk.bin",
+    "faulty private keys",
+    "t0_recovered.npy",
+    "true complete s1/s2/t0"
+  ],
+  "source_state": {
+    "json": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\state.json",
+      "sha256": "c6235fdcaf8a96f98edc45c2627e8cedd73e28f0d4834c94caa067d9043f73f9",
+      "bytes": 5525
+    },
+    "npz": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\state.npz",
+      "sha256": "1f81fed223cd8bd0c7694b57fbb56262f8cefd6de279c306cf5327deb9d86393",
+      "bytes": 10004848
+    }
+  },
+  "frozen_state": {
+    "json": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\state.json",
+      "sha256": "c6235fdcaf8a96f98edc45c2627e8cedd73e28f0d4834c94caa067d9043f73f9",
+      "bytes": 5525
+    },
+    "npz": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\state.npz",
+      "sha256": "1f81fed223cd8bd0c7694b57fbb56262f8cefd6de279c306cf5327deb9d86393",
+      "bytes": 10004848
+    }
+  },
+  "public_inputs": {
+    "cache": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\cache_full_public.npz",
+      "sha256": "97e3c3dac293b09953e676138f02a4d6baa48ffd37a2f8cf05766899ea69bde4",
+      "bytes": 1109403960
+    },
+    "public_key": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\ml_dsa_pk.bin",
+      "sha256": "991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002",
+      "bytes": 1312
+    }
+  },
+  "source_code": {
+    "certify_t0_blind_poly_1126.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\certify_t0_blind_poly_1126.py",
+      "sha256": "671c5254318162c70f0477dc2e087e6d4b245368d78eeeb6fbcb455e3e485714",
+      "bytes": 8896
+    },
+    "t0_attack.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_attack.py",
+      "sha256": "4e6c1c8051172504bf6fb764f28a091083f7ad822adff6b9addc38d98d8d78be",
+      "bytes": 11444
+    },
+    "t0_common.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_common.py",
+      "sha256": "6d07924d2e31f92afa30f311b45486600560fd2b3d06d76036f837705e298393",
+      "bytes": 6803
+    },
+    "t0_blind_1106/t0_blind_resume_1106.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\t0_blind_resume_1106.py",
+      "sha256": "6e5c610fa23c73baf923d9a5c97866a92989a1d725d3af2429921de40b5a05d7",
+      "bytes": 7801
+    }
+  },
+  "run_config": {
+    "coordinates": 256,
+    "extrema_lp_count": 512,
+    "per_lp_seconds": 120,
+    "wall_seconds": 5400,
+    "external_timeout_seconds": 5700,
+    "checkpoint_after_each_coordinate": true,
+    "freeze_rows_idx_in_certificate": true,
+    "automatic_followup": false
+  },
+  "command": "wsl.exe -d Ubuntu -- bash -lc 'cd \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700\" && /usr/bin/time -v -o \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_poly0_cert_1127/poly0_cert.resource.log\" timeout --signal=TERM --kill-after=30s 5700s /usr/bin/python3 certify_t0_blind_poly_1126.py --cache \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_blind_1106/cache_full_public.npz\" --pk \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/ml_dsa_pk.bin\" --state-prefix \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_poly0_cert_1127/state\" --cert-prefix \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_poly0_cert_1127/poly0_cert\" --poly 0 --per-lp-seconds 120 --wall-seconds 5400 > \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_poly0_cert_1127/poly0_cert.log\" 2>&1'",
+  "acceptance": {
+    "required_status": "POLY_CERTIFIED_NUMERIC_UNIQUE_INTEGER",
+    "all_512_lp_optimal": true,
+    "all_coordinate_widths_below": 0.999999,
+    "rounded_midpoint_inside_interval_and_t0_bounds": true,
+    "integer_assignment_max_lp_violation_at_most": 1e-05,
+    "output_only_after_all_coordinates": "recovered_poly_0.npy",
+    "domain": "declared selected LP rows only; HiGHS numerical optimality, not exact rational proof",
+    "no_complete_t0_until_all_4_polys_certified": true
+  },
+  "checks": {
+    "source_poly_0": true,
+    "source_next_iter_25": true,
+    "source_status_review": true,
+    "source_json_rows_1250000": true,
+    "source_npz_rows_1250000": true,
+    "source_tilde_prev_256": true,
+    "no_completed_poly": true,
+    "public_only": true,
+    "cache_hash_match": true,
+    "pk_hash_match": true,
+    "prior_run_exit_zero": true
+  },
+  "gate": "READY_FOR_ONE_BOUNDED_POLY0_FULL_COORDINATE_CERTIFICATE"
+}

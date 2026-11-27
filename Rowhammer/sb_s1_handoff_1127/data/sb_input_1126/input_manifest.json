@@ -1,0 +1,93 @@
+{
+  "event": "sb1126_coefficient_candidate_input_freeze",
+  "date": "2026-11-26",
+  "stage": "SB_COEFFICIENT_AND_CANDIDATE_RECOVERY_ONLY",
+  "mode": "declared_public_inputs_only_no_private_key",
+  "private_key_read": false,
+  "existing_t0_candidate_used": false,
+  "ta_coefficient_or_candidate_input_used": false,
+  "complete_strict_blind_instance_ready": false,
+  "blocking_input": "blind_t0_not_yet_certified",
+  "allowed_inputs": [
+    "ML-DSA-44 public key",
+    "faulty signatures",
+    "CSV off/mask/shift"
+  ],
+  "observability_scope": "本实验声明 CSV 的 off/mask/shift 为攻击者可观测翻转描述；本脚本不额外证明现实攻击者必然可获得这些字段。",
+  "forbidden_inputs": [
+    "ml_dsa_sk.bin",
+    "faulty private keys / s1key_*.bin",
+    "mb_full_1126.json and other TA coefficient products",
+    "t0_recovered.npy and other pre-existing t0 products"
+  ],
+  "rows": 2216,
+  "inputs": {
+    "csv": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\s1flips_current_1126.csv",
+      "sha256": "759668ff20345680e81e85b3e267b4e55d6c036b2470b0082647d52f48e0163e",
+      "bytes": 185933
+    },
+    "public_key": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\ml_dsa_pk.bin",
+      "sha256": "991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002",
+      "bytes": 1312
+    },
+    "signature_manifest": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\signature_manifest.jsonl",
+      "sha256": "1ba3abc195704e594f2f3ff9ca071fbb38d63bd605c6f9ab1e9ad3e21accc8fd",
+      "bytes": 395475
+    }
+  },
+  "signature_count": 2216,
+  "signature_bytes_each": 2420,
+  "source_code_and_binary": {
+    "sigcorrect_s1_mb_blind.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sigcorrect_s1_mb_blind.py",
+      "sha256": "e607fa38f0314d60310337fc92b608687d6db57b95accda5267d45fa911b58c8",
+      "bytes": 6882
+    },
+    "sigcorrect_s1_mb.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sigcorrect_s1_mb.py",
+      "sha256": "ff0e8555dab19264de144841a82ae6f72f61242afb55328fb89ac4c7c9130c45",
+      "bytes": 6253
+    },
+    "blind_expand_1106.c": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\blind_expand_1106.c",
+      "sha256": "98c5b5a8697203596f09449409c47dd86b296710f761f75184f1566bb6d9bc9b",
+      "bytes": 11248
+    },
+    "blind_expand_1106": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\blind_expand_1106",
+      "sha256": "69254456f32685334d3dfdb80546630cc52738dae7f9fbc6cf7bd00601b423a3",
+      "bytes": 14981256
+    },
+    "solve_blind_candidates.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\solve_blind_candidates.py",
+      "sha256": "d0e772c7429eb4e17ba0a5f2453f11f052130134456a12f4afa1aaa317e2954b",
+      "bytes": 7652
+    }
+  },
+  "base_command": "wsl.exe -d Ubuntu -- bash -lc 'cd \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700\" && /usr/bin/time -v -o \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/sb_input_1126/base.resource.log\" timeout --signal=TERM --kill-after=30s 1800s /usr/bin/python3 sigcorrect_s1_mb_blind.py --csv \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/s1flips_current_1126.csv\" --dir \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/faulty_sigs_s1\" --pk \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/ml_dsa_pk.bin\" --out \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/sb_input_1126/base.json\" > \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/sb_input_1126/base.log\" 2>&1'",
+  "base_timeout_seconds": 1800,
+  "expansion_scope": "only MISS records; add at most one originally zero byte lane; no uncovered-space exclusion claim",
+  "output_plan": [
+    "base.json",
+    "base.log",
+    "base.resource.log",
+    "miss_lines.txt",
+    "expanded.jsonl",
+    "expanded.log",
+    "consensus.json",
+    "candidate_package.json",
+    "public_audit.json"
+  ],
+  "checks": {
+    "csv_row_count_2216": true,
+    "all_2216_signatures_present_and_2420_bytes": true,
+    "signature_tags_unique": true,
+    "public_key_1312_bytes": true,
+    "base_command_has_no_sk": true,
+    "outputs_were_absent": true
+  },
+  "gate": "READY_FOR_SB1126_BLIND_BASE_REPLAY"
+}

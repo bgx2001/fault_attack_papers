@@ -1,0 +1,437 @@
+{
+  "event": "strict_blind_full_s1_research_handoff",
+  "date": "2026-11-27",
+  "package_mode": "lightweight_local_workspace_handoff",
+  "self_contained_offline": false,
+  "workspace": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d",
+  "goal": "SB full s1 recovery; current blocker is public t0 provenance and numeric certification",
+  "current_state": {
+    "TA887_full_s1_recovered_twice_but_not_SB": true,
+    "SB_fully_determined": 817,
+    "SB_not_fully_determined": 207,
+    "SB_known_bits": 2690,
+    "SB_candidate_log2_product": 249.86126537489977,
+    "blind_t0_current_poly": 0,
+    "blind_t0_next_iter": 25,
+    "blind_t0_rows": 1250000,
+    "blind_t0_state_status": "MAX_ITERS_NEEDS_REVIEW",
+    "poly0_certificate_status": "NUMERIC_LIMIT_INCOMPLETE",
+    "poly0_certified_coordinates": 0,
+    "SB_lattice_constructed": false,
+    "SB_s1_solver_run": false,
+    "SB_s1_recovered": false
+  },
+  "included_files": [
+    {
+      "package_path": "data/public/ml_dsa_pk.bin",
+      "role": "public_key",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\ml_dsa_pk.bin",
+      "bytes": 1312,
+      "sha256": "991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002"
+    },
+    {
+      "package_path": "data/public/s1flips_current_1126.csv",
+      "role": "declared_observable_fault_metadata",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\s1flips_current_1126.csv",
+      "bytes": 185933,
+      "sha256": "759668ff20345680e81e85b3e267b4e55d6c036b2470b0082647d52f48e0163e"
+    },
+    {
+      "package_path": "data/sb_input_1126/candidate_package.json",
+      "role": "SB817_candidate_package",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\candidate_package.json",
+      "bytes": 80136,
+      "sha256": "0034476cf23765dd480892f0e7123e10a1ff8792f5724924f7611c21b0917d23"
+    },
+    {
+      "package_path": "data/sb_input_1126/base.json",
+      "role": "SB_public_base_corrections",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\base.json",
+      "bytes": 752345,
+      "sha256": "31397f8931a3d87f3f86216b65a90466bdbe09a22b035e59199d2c5c44706270"
+    },
+    {
+      "package_path": "data/sb_input_1126/expanded.jsonl",
+      "role": "SB_public_expansion",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\expanded.jsonl",
+      "bytes": 384980,
+      "sha256": "0499746a76b30b3ec15bac43102b1e124d6e2b13edefd75613b99fd45bf4bc19"
+    },
+    {
+      "package_path": "data/sb_input_1126/consensus.json",
+      "role": "SB_public_consensus",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\consensus.json",
+      "bytes": 74130,
+      "sha256": "1b3eb49caee170777bfb8ce33c3fc7791fe99814d7fe13d5d1aa7f27423f01ea"
+    },
+    {
+      "package_path": "data/sb_input_1126/input_manifest.json",
+      "role": "SB_input_manifest",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\input_manifest.json",
+      "bytes": 4792,
+      "sha256": "3b6da5c83468bf47b5bf36250cd5945fdaba87a2a76d799f44e744e307f3e346"
+    },
+    {
+      "package_path": "data/sb_input_1126/signature_manifest.jsonl",
+      "role": "SB_signature_hash_manifest",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\signature_manifest.jsonl",
+      "bytes": 395475,
+      "sha256": "1ba3abc195704e594f2f3ff9ca071fbb38d63bd605c6f9ab1e9ad3e21accc8fd"
+    },
+    {
+      "package_path": "data/sb_input_1126/public_audit.json",
+      "role": "SB_public_audit_13_of_13",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\public_audit.json",
+      "bytes": 2325,
+      "sha256": "e16fc6ed9acd81380ac1fd46c592774f9c0ca2ec25aa0cee609ee8664d00477e"
+    },
+    {
+      "package_path": "data/sb_input_1126/recovery_readiness.json",
+      "role": "SB_readiness_T0_blocked",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\recovery_readiness.json",
+      "bytes": 4869,
+      "sha256": "0668e3edb3f738a4e833128dbf20dcef9ed5029b0ba78e37078963016c68d1a8"
+    },
+    {
+      "package_path": "data/sb_input_1126/miss_lines.txt",
+      "role": "SB_expansion_scope",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\miss_lines.txt",
+      "bytes": 1950,
+      "sha256": "acb6921903b7f1c61cbdc557904003d7e1827e2236941897edaa31f791dfef8d"
+    },
+    {
+      "package_path": "data/t0_blind_1127/state.json",
+      "role": "latest_public_LP_state_not_certified_t0",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\state.json",
+      "bytes": 5525,
+      "sha256": "c6235fdcaf8a96f98edc45c2627e8cedd73e28f0d4834c94caa067d9043f73f9"
+    },
+    {
+      "package_path": "data/t0_blind_1127/state.npz",
+      "role": "latest_public_LP_arrays_not_certified_t0",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\state.npz",
+      "bytes": 10004848,
+      "sha256": "1f81fed223cd8bd0c7694b57fbb56262f8cefd6de279c306cf5327deb9d86393"
+    },
+    {
+      "package_path": "data/t0_blind_1127/input_manifest.json",
+      "role": "public_LP_run_manifest",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\input_manifest.json",
+      "bytes": 4503,
+      "sha256": "91d06c576dc3fba3ed7755c337186ce47ded3784dd27865ef3401f14422a6c29"
+    },
+    {
+      "package_path": "data/t0_blind_1127/resume.log",
+      "role": "public_LP_run_log",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\resume.log",
+      "bytes": 471,
+      "sha256": "3b92bba922d48661c83076835d5b949001d1b5ec0883d9aec041f9d79b919f56"
+    },
+    {
+      "package_path": "data/t0_blind_1127/resume.resource.log",
+      "role": "public_LP_resources",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\resume.resource.log",
+      "bytes": 1205,
+      "sha256": "ca1a9a240ba44fd5427e3276462b51c0ab5c422c8f114447df99fa68fc67682a"
+    },
+    {
+      "package_path": "data/t0_poly0_cert_1127/poly0_cert.json",
+      "role": "NUMERIC_LIMIT_INCOMPLETE_certificate_status",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\poly0_cert.json",
+      "bytes": 910,
+      "sha256": "cf440fd024b04e21500dc4c276c13dd2f03db4470687ceb40b1a76edd411087d"
+    },
+    {
+      "package_path": "data/t0_poly0_cert_1127/poly0_cert.npz",
+      "role": "incomplete_public_numeric_certificate",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\poly0_cert.npz",
+      "bytes": 10010182,
+      "sha256": "acbb9d5a62230895b6bccf7f77afde78239fe621963bc810c970725803efa6f0"
+    },
+    {
+      "package_path": "data/t0_poly0_cert_1127/poly0_cert.log",
+      "role": "incomplete_certificate_log",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\poly0_cert.log",
+      "bytes": 112,
+      "sha256": "d6231bdcdf4301201c9527cef63d4950bd5e939a3879254ebd152b43b50db366"
+    },
+    {
+      "package_path": "data/t0_poly0_cert_1127/poly0_cert.resource.log",
+      "role": "incomplete_certificate_resources",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\poly0_cert.resource.log",
+      "bytes": 1338,
+      "sha256": "e0558ca3f347f6be3204bce1623dc78993c60daeb5faec02ffe1724f612f6e0c"
+    },
+    {
+      "package_path": "data/t0_poly0_cert_1127/input_manifest.json",
+      "role": "poly0_certificate_manifest",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_poly0_cert_1127\\input_manifest.json",
+      "bytes": 5542,
+      "sha256": "e99e62ac91158f585454c926ab1d536b8286a436f1bf1afa021ec0ff2cb5b062"
+    },
+    {
+      "package_path": "data/t0_blind_1106/public_audit.json",
+      "role": "limited_scope_public_t0_audit",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\public_audit.json",
+      "bytes": 1200,
+      "sha256": "d345931645a0c8423ccfb8589e0c73246d58f0de2d0d8f44e027ee7c95caabfe"
+    },
+    {
+      "package_path": "code/sb_coefficients/sigcorrect_s1_mb_blind.py",
+      "role": "SB_public_entrypoint",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sigcorrect_s1_mb_blind.py",
+      "bytes": 6882,
+      "sha256": "e607fa38f0314d60310337fc92b608687d6db57b95accda5267d45fa911b58c8"
+    },
+    {
+      "package_path": "code/sb_coefficients/sigcorrect_s1_mb.py",
+      "role": "SB_correction_core_review_required",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sigcorrect_s1_mb.py",
+      "bytes": 6253,
+      "sha256": "ff0e8555dab19264de144841a82ae6f72f61242afb55328fb89ac4c7c9130c45"
+    },
+    {
+      "package_path": "code/sb_coefficients/blind_expand_1106.c",
+      "role": "SB_expansion_source",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\blind_expand_1106.c",
+      "bytes": 11248,
+      "sha256": "98c5b5a8697203596f09449409c47dd86b296710f761f75184f1566bb6d9bc9b"
+    },
+    {
+      "package_path": "code/sb_coefficients/solve_blind_candidates.py",
+      "role": "SB_consensus_source",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\solve_blind_candidates.py",
+      "bytes": 7652,
+      "sha256": "d0e772c7429eb4e17ba0a5f2453f11f052130134456a12f4afa1aaa317e2954b"
+    },
+    {
+      "package_path": "code/sb_coefficients/verify_blind_public_1106.py",
+      "role": "SB_public_verification_dependency",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\verify_blind_public_1106.py",
+      "bytes": 12138,
+      "sha256": "c28c2f704b5b128cc13360a2eda9248ce2628311ec2db397fa06cd1be22f0f5f"
+    },
+    {
+      "package_path": "code/sb_coefficients/verify_sb1126_public_1126.py",
+      "role": "SB_independent_public_audit",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\verify_sb1126_public_1126.py",
+      "bytes": 15378,
+      "sha256": "c55a00fe0f13fa8b9d4f116b6a356a0aaea0b3c32e375c8d3a5cf383cd5997c7"
+    },
+    {
+      "package_path": "code/sb_coefficients/prepare_sb1126_inputs_1126.py",
+      "role": "SB_manifest_preparation",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\prepare_sb1126_inputs_1126.py",
+      "bytes": 5612,
+      "sha256": "9c5422919d05210d4f71de604212047fa0e9cd690d79b705344915ef424eef80"
+    },
+    {
+      "package_path": "code/sb_coefficients/finalize_sb1126_readiness_1126.py",
+      "role": "SB_readiness_summary",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\finalize_sb1126_readiness_1126.py",
+      "bytes": 7582,
+      "sha256": "45ec31629dca155025699c89804cc2d48ed3c6b4bac5b476d4ae05c110e378e5"
+    },
+    {
+      "package_path": "code/t0_public/prepare_t0_blind_1127.py",
+      "role": "public_t0_checkpoint_preparation",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\prepare_t0_blind_1127.py",
+      "bytes": 5654,
+      "sha256": "f1130d5eb5ee295adb772406d8e0a7b22723c1c823cab49b9c6d6bc26cbed074"
+    },
+    {
+      "package_path": "code/t0_public/t0_blind_resume_1127.py",
+      "role": "public_t0_resume_entrypoint",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_resume_1127.py",
+      "bytes": 7734,
+      "sha256": "39e85f86e883f86d0ed3f8d3770349698442012194e844f3a0117e1bf8a7f6ed"
+    },
+    {
+      "package_path": "code/t0_public/prepare_t0_poly0_cert_1127.py",
+      "role": "public_t0_certificate_preparation",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\prepare_t0_poly0_cert_1127.py",
+      "bytes": 6064,
+      "sha256": "483c328cd593232d450092ec1c33175db40dee4d0925d8ca8c2de8363a2b4762"
+    },
+    {
+      "package_path": "code/t0_public/certify_t0_blind_poly_1126.py",
+      "role": "numeric_certificate_review_required",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\certify_t0_blind_poly_1126.py",
+      "bytes": 8896,
+      "sha256": "671c5254318162c70f0477dc2e087e6d4b245368d78eeeb6fbcb455e3e485714"
+    },
+    {
+      "package_path": "code/t0_public/t0_common.py",
+      "role": "public_math_common",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_common.py",
+      "bytes": 6803,
+      "sha256": "6d07924d2e31f92afa30f311b45486600560fd2b3d06d76036f837705e298393"
+    },
+    {
+      "package_path": "code/t0_public/t0_attack_LEGACY_TRUTH_CAPABLE.py",
+      "role": "legacy_truth_capable_do_not_use_default_for_SB",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_attack.py",
+      "bytes": 11444,
+      "sha256": "4e6c1c8051172504bf6fb764f28a091083f7ad822adff6b9addc38d98d8d78be"
+    },
+    {
+      "package_path": "code/t0_public/t0_blind_resume_1106.py",
+      "role": "earlier_public_t0_resume",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\t0_blind_resume_1106.py",
+      "bytes": 7801,
+      "sha256": "6e5c610fa23c73baf923d9a5c97866a92989a1d725d3af2429921de40b5a05d7"
+    },
+    {
+      "package_path": "code/ta_reference_only/real887_f1_public_1126.py",
+      "role": "public_math_reference_not_SB_input",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\real887_f1_public_1126.py",
+      "bytes": 4795,
+      "sha256": "69295ceafeb873af82531eb9701dcd702517fc9d7160bc9a900030e344ca443d"
+    },
+    {
+      "package_path": "docs/research_evidence_chain_and_remaining_gaps_1127.md",
+      "role": "evidence_chain_audit",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\research_evidence_chain_and_remaining_gaps_1127.md",
+      "bytes": 54924,
+      "sha256": "653ccc2bd916fd878a87c1e7f2b5fbd706d2c7ed217ec64b537c2cdc3fb46309"
+    },
+    {
+      "package_path": "docs/t0_route_static_review_1127.md",
+      "role": "conditional_48_coordinate_route_review",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_route_static_review_1127.md",
+      "bytes": 17304,
+      "sha256": "74a1f96f3223612639026c91c11cfdfd11d3a30aeb44cdc1b0d822abd0c6c5c4"
+    },
+    {
+      "package_path": "docs/t0_outer_certificate_math_acceptance_prereg_1127.md",
+      "role": "outer_certificate_preregistration",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_outer_certificate_math_acceptance_prereg_1127.md",
+      "bytes": 7312,
+      "sha256": "64121224417cfbab02b6b82cd7ec0ced1f410736966d37d9ef7a2f8fe0af3db8"
+    },
+    {
+      "package_path": "docs/t0_proposition2_static_evidence_audit_1127.md",
+      "role": "proposition2_evidence_audit",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_proposition2_static_evidence_audit_1127.md",
+      "bytes": 19416,
+      "sha256": "b18848627b0677b1395b0aef3c13c9861a98d182f8a92335f4c834aefdbbef21"
+    },
+    {
+      "package_path": "docs/t0_paper_theory_review_1127.md",
+      "role": "paper_theory_review",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_paper_theory_review_1127.md",
+      "bytes": 8997,
+      "sha256": "16f5081aba072a7561e13a061bd1bfc8806b3b0b10d8f7a1288085ee389bfd10"
+    },
+    {
+      "package_path": "docs/synthetic_outer_acceptance_report.md",
+      "role": "FAIL_SOUNDNESS_record",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\synthetic_outer_acceptance_1127\\acceptance_report.md",
+      "bytes": 4219,
+      "sha256": "c36542347e135e58298b4c676af5a578839dde11cd0d4a2e1a6dc5e0c379d32c"
+    },
+    {
+      "package_path": "docs/real824_full_s1_recovery_feasibility_protocol_1125.md",
+      "role": "E0_E3_and_TA_SB_definitions",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\real824_full_s1_recovery_feasibility_protocol_1125.md",
+      "bytes": 31611,
+      "sha256": "2ca001f10b1501052a5fefe19086038bf488117fc08b49870998fd80e0d076f6"
+    },
+    {
+      "package_path": "docs/real887_E1_E3_end_to_end_evidence_1126_TA_REFERENCE_ONLY.md",
+      "role": "TA_positive_control_not_SB_evidence",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\real887_E1_E3_end_to_end_evidence_1126.md",
+      "bytes": 5777,
+      "sha256": "a43426288601801f1fe266ba4babceb8294f662d3e1fd30f4b4a0fc1dce0d3de"
+    },
+    {
+      "package_path": "docs/real824_f2_structural_gate_static_review_1126.md",
+      "role": "structural_gate_failure_review",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\real824_f2_structural_gate_static_review_1126.md",
+      "bytes": 13306,
+      "sha256": "39a8ef52bcba1e85e9b6ff401ba2a1964bf50a8e09df9f99949f19d3f3477967"
+    },
+    {
+      "package_path": "docs/fips204.pdf",
+      "role": "standard_reference",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\fips204.pdf",
+      "bytes": 3291746,
+      "sha256": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b"
+    },
+    {
+      "package_path": "docs/paper_uncompressing_dilithium_crypto2025.pdf",
+      "role": "paper_reference",
+      "source_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\paper_uncompressing_dilithium_crypto2025.pdf",
+      "bytes": 1208576,
+      "sha256": "ec6fee5500e9933884092aacccdd782ed30afd25e36f63dcd1fe712fc4f799aa"
+    },
+    {
+      "package_path": "PROMPT.txt",
+      "role": "new_window_prompt",
+      "source_path": null,
+      "bytes": 5734,
+      "sha256": "9aac4663313e7610fa56d8ce87975e943ce6035d0043783d61f475dd907e46fd"
+    },
+    {
+      "package_path": "START_HERE.md",
+      "role": "handoff_guide",
+      "source_path": null,
+      "bytes": 8253,
+      "sha256": "c0001e41ebd4d98e04ed4ee708621faee7adacb46fa1fba8f69dfd6079e0b5c7"
+    },
+    {
+      "package_path": "build_sb_s1_handoff_1127.py",
+      "role": "reproducible_packaging_script",
+      "source_path": null,
+      "bytes": 16898,
+      "sha256": "cc12e70f918dcf95feb3ce9ff5612684b6e9b375779d8f2910b5b73259813cee"
+    }
+  ],
+  "external_public_inputs": {
+    "cache_full_public.npz": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\cache_full_public.npz",
+      "bytes": 1109403960,
+      "sha256": "97e3c3dac293b09953e676138f02a4d6baa48ffd37a2f8cf05766899ea69bde4",
+      "included_in_zip": false,
+      "reason": "avoid duplicating 1.11 GB; required separately for offline transfer"
+    },
+    "faulty_sigs_s1": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\faulty_sigs_s1",
+      "listed_files": 2216,
+      "bytes_each": 2420,
+      "listed_total_bytes": 5362720,
+      "manifest_sha256": "1ba3abc195704e594f2f3ff9ca071fbb38d63bd605c6f9ab1e9ad3e21accc8fd",
+      "included_in_zip": false,
+      "all_listed_hashes_verified": true
+    }
+  },
+  "forbidden_SB_inputs": [
+    "ml_dsa_sk.bin and faulty private keys",
+    "s1key_*.bin",
+    "t0_recovered.npy and other pre-existing/TA t0 products",
+    "mb_full_*.json and other TA coefficient products",
+    "TA887/824 instances, bases, checkpoints, recovery candidates and truth audits",
+    "true complete s1/s2/t0, truth targets, truth distances, truth early stop"
+  ],
+  "known_failure_states": [
+    "FAIL_SOUNDNESS",
+    "STRUCTURAL_GATE_FAILURE",
+    "NUMERIC_LIMIT_INCOMPLETE"
+  ],
+  "validation": {
+    "all_selected_sources_present": true,
+    "all_copy_hashes_match": true,
+    "all_expected_frozen_hashes_match": true,
+    "external_cache_hash_match": true,
+    "signature_manifest_2216_hashes_match": true,
+    "forbidden_private_or_TA_data_files_packaged": false,
+    "candidate_coordinate_accounting_pass": true,
+    "t0_state_and_incomplete_certificate_match": true
+  },
+  "limitations": [
+    "This package does not certify blind t0 or SB s1 recovery.",
+    "TA887 documentation/code is reference only and does not convert TA inputs into SB inputs.",
+    "The 12-case outer-certificate acceptance remains FAIL_SOUNDNESS.",
+    "Large external public inputs must be carried separately for offline transfer."
+  ]
+}

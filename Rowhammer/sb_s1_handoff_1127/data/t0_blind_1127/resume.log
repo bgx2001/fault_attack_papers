@@ -1,0 +1,6 @@
+POLY 0 hints=61594839 restored_rows=1150000 next_iter=23 C=1.0
+ITER {"poly": 0, "iter": 23, "added": 50000, "rows": 1200000, "move": 0.4778462323383792, "C_after": 1.0, "seconds": 293.5246362686157}
+SAMPLE_DIAMETER_DEFERRED poly=0 iter=23 rows=1200000
+ITER {"poly": 0, "iter": 24, "added": 50000, "rows": 1250000, "move": 7.083372111083008e-09, "C_after": 1.0, "seconds": 306.997478723526}
+SAMPLE_DIAMETER_DEFERRED poly=0 iter=24 rows=1250000
+STOP MAX_ITERS_NEEDS_REVIEW

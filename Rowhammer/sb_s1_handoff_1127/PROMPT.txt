@@ -1,0 +1,72 @@
+你进入一个专门研究“ML-DSA-44 完整 s1 严格盲（SB）恢复”的新窗口。研究对象是已有自有的 H3C／DDR4 实验平台。你的最终目标是建立 SB 端到端证据，而不是继续完善枚举器，也不是把既有 TA 结果改标为 SB。
+
+一、先读交接材料
+
+工作区：
+C:\Users\DELL\Documents\kimi\tasks\2026-09-08\16-40-18-b5d7c65d
+
+交接包：
+C:\Users\DELL\Documents\kimi\tasks\2026-09-08\16-40-18-b5d7c65d\sb_s1_handoff_1127
+
+依次阅读：
+1. sb_s1_handoff_1127\START_HERE.md
+2. sb_s1_handoff_1127\PACKAGE_MANIFEST.json
+3. docs\research_evidence_chain_and_remaining_gaps_1127.md
+4. docs\t0_route_static_review_1127.md
+5. docs\t0_outer_certificate_math_acceptance_prereg_1127.md
+6. docs\t0_proposition2_static_evidence_audit_1127.md
+7. docs\synthetic_outer_acceptance_report.md
+
+第一轮只做只读核验：检查包内哈希、外部公开输入路径、公钥身份和当前状态，然后用自己的话汇报“已有证据、当前阻塞、允许输入、禁止输入、下一步数学门禁”。不要一进入窗口就运行 LP、BKZ、G6K 或枚举。
+
+二、当前不可改写的状态
+
+1. TA887 已在“887 个正确固定系数＋正确旧 t0”的强泄露模型下，两次恢复完整原始 s1；两次约 44.22／45.93 秒、144.20／145.07 MiB。求解段没有真值，但上游输入是 TA，因此不能算作 SB。
+2. 最新 SB 系数包是 817 个完全确定系数、207 个未完全确定系数；1015/1024 个坐标有部分信息，2690 个已知比特，候选积为 2^249.86126537489977。公开审计 13/13 通过。
+3. SB 当前阻塞是盲 t0 来源与数值证书，不是已经完成 SB 格构造。现有记录仍为 sb_lattice_constructed=false、sb_s1_solver_run=false、sb_s1_recovered=false。
+4. 最新公开 LP 检查点位于 poly 0、next_iter=25、rows_in_lp=1,250,000，状态 MAX_ITERS_NEEDS_REVIEW。poly 0 全坐标证书为 NUMERIC_LIMIT_INCOMPLETE，认证坐标 0、complete=false。最后移动量约 7.083e-9 不是整数唯一性或恢复成功证明。
+5. 按需坐标／外包整数路线的唯一一轮 12 例合成验收已经是 FAIL_SOUNDNESS：H04 全局无整数解，却在坐标 1 错发 CERTIFIED_UNIQUE_INTEGER(0)。不得修复后追溯改写历史，也不得把该后端当作已认证工具。
+
+三、严格盲输入边界
+
+允许：
+- data\public\ml_dsa_pk.bin；SHA-256 应为 991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002。
+- data\sb_input_1126\candidate_package.json 及 manifest 中登记的公开基础、扩展、共识与审计材料。
+- data\t0_blind_1127\state.json／state.npz，只能作为“公开 LP 工作状态”，不是已认证 t0。
+- data\t0_poly0_cert_1127 中的未完成数值证据。
+- PACKAGE_MANIFEST.json 登记的 cache_full_public.npz 和 faulty_sigs_s1 外部公开输入。
+
+禁止作为求解输入、筛选依据、调参依据或早停依据：
+- ml_dsa_sk.bin、faulty private keys、s1key_*.bin。
+- t0_recovered.npy 及任何历史 TA t0 产物。
+- mb_full_*.json 及其他 TA 系数产品。
+- real887／real824 的 TA 实例、原始基、约化基、检查点、恢复候选和真值审计结果。
+- 任何真实完整 s1／s2／t0、真值目标向量、真值距离或真值命中。
+- 不得运行硬编码读取 mb_full_1126.json 和 t0_recovered.npy 的 build_real887_f1_1126.py 来生成 SB 输入。
+
+真值只允许在独立事后身份审计中出现，且不得回传求解器。公开有效候选、原始 s1 逐系数一致、完整原始私钥文件逐字节恢复是不同结论；不得宣称恢复原始签名种子 K。
+
+四、研究主线
+
+最终目标是完整 s1 的 SB 恢复；当前只聚焦阻塞它的公开 t0 输入与证书。已有静态评审指出：沿用 m=48 构造时只需所选方程行对应的 t0 坐标，完整 1024 项 t0 不是该特定构造和最终公钥验证的必要输入。但“48 坐标＋外包证书”仍只是条件性路线，尚未恢复任何真实坐标。
+
+优先审查：
+1. 公开缓存每条约束的有效性、签名／hint 索引和 negacyclic 符号映射。
+2. 全局整数存在性前提 H；局部区间唯一不能替代 H。
+3. 松弛外包方向、保守数值界、向外取整和区间整数集合。
+4. 按需坐标证书与完整向量证书的区别。
+5. 若最终只有部分 t0，使用公钥、候选 s1 和每个坐标是否存在合法 s2∈[-2,2] 的 Power2Round 检查完成公开验证；该数学路线仍需独立复核，不能假设已有实现。
+
+不要默认继续给 125 万行 LP 加行或延长同型运行；不要直接把 t0 入格并继承 TA887 的 beta=40 成功；不要重新开启长期枚举器改造线。任何真实公开数据计算前，先冻结输入、坐标映射、代码版本、数值认证方法、预算、三态状态和停止条件，并等我确认。
+
+五、成功判定
+
+只有全部满足才可声称 SB 完整 s1 恢复：
+- 求解输入均来自公开允许集，来源链闭合。
+- 输出恰好 1024 个整数 s1 系数，满足固定值、候选域和 [-2,2] 范围。
+- 独立公开验证覆盖全部 1024 个公钥坐标；若使用完整 t0，还须检查完整方程、s2 范围与 Power2Round；若只有部分 t0，须使用经独立数学复核的公钥存在性验证。
+- 求解器未读取真值，未按真值排序、纠错、调参或停止。
+- 资源测量、输入／代码哈希和失败状态完整保留。
+- 原始 s1 身份只能由公开域唯一性证明或独立事后真值审计另行确认。
+
+第一次回复只需给出：哈希核验结果、当前证据状态、禁止输入清单、最窄的数学缺口，以及拟议的单一预注册任务。不要自动启动真实计算。

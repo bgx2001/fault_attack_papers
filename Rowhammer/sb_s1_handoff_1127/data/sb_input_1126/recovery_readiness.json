@@ -1,0 +1,116 @@
+{
+  "event": "sb1126_coefficient_track_complete_recovery_blocked_on_blind_t0",
+  "date": "2026-11-26",
+  "mode": "SB_coefficient_track_only",
+  "private_key_read": false,
+  "ta_coefficient_or_candidate_input_used": false,
+  "existing_t0_candidate_used": false,
+  "counts": {
+    "fully_determined": 817,
+    "not_fully_determined": 207,
+    "coefficients_with_any_known_bit": 1015,
+    "known_bits": 2690,
+    "candidate_distribution_all_1024": {
+      "1": 817,
+      "2": 155,
+      "3": 29,
+      "4": 14,
+      "5": 9
+    },
+    "candidate_log2_cartesian_product": 249.86126537489977
+  },
+  "artifacts": {
+    "input_manifest": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\input_manifest.json",
+      "sha256": "3b6da5c83468bf47b5bf36250cd5945fdaba87a2a76d799f44e744e307f3e346"
+    },
+    "candidate_package": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\candidate_package.json",
+      "sha256": "0034476cf23765dd480892f0e7123e10a1ff8792f5724924f7611c21b0917d23"
+    },
+    "public_audit": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\sb_input_1126\\public_audit.json",
+      "sha256": "e16fc6ed9acd81380ac1fd46c592774f9c0ca2ec25aa0cee609ee8664d00477e"
+    }
+  },
+  "resources_by_stage": {
+    "base": {
+      "wall_seconds": 94.13,
+      "maximum_rss_kib": 29360,
+      "maximum_rss_mib": 28.671875,
+      "exit_status": 0,
+      "sha256": "40f8731dd52c5afa8e3f8b61d58ae5217343bd40763d7ba597af1836255a2474"
+    },
+    "expanded": {
+      "wall_seconds": 122.89,
+      "maximum_rss_kib": 7380,
+      "maximum_rss_mib": 7.20703125,
+      "exit_status": 0,
+      "sha256": "535f3b495299a2f994ab08042890302575ae96d2c6bfc470a616c4e97741e99f"
+    },
+    "consensus": {
+      "wall_seconds": 4.2,
+      "maximum_rss_kib": 30860,
+      "maximum_rss_mib": 30.13671875,
+      "exit_status": 0,
+      "sha256": "ea59cff5f5b992283c00c109f0b6d2a0ba9131290c3219c072583eb3d7d9e3a7"
+    },
+    "public_audit": {
+      "wall_seconds": 29.83,
+      "maximum_rss_kib": 45940,
+      "maximum_rss_mib": 44.86328125,
+      "exit_status": 0,
+      "sha256": "47a947549c41bc0f0832bbce064804578935faa23d1ea05590352dc2d54c57a9"
+    }
+  },
+  "recorded_stage_wall_sum_seconds": 251.04999999999998,
+  "resource_note": "四阶段墙钟之和仅供输入恢复核算，不包含冻结准备，也不是完整 SB 攻击时间或 s1 求解时间。",
+  "ta887_evidence_hashes_unchanged": {
+    "real887_f1_1126.manifest.json": "9a37b13276c0dae8d9af8bf1e2255f84ff44af3a5b3782e5484a620a9b850550",
+    "real887_f3_flatter_b40_1126.result.json": "4ab356420ca83a201c57e3134e95eb82246deb5e85fea8ef859d00c417a10f89",
+    "real887_f5_flatter_b40_repro1_1126.result.json": "78ce34f884295702d50c3ee188b2797bcdbcad93913c2f68f4415bd1a1d71c32"
+  },
+  "blind_t0": {
+    "state_path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\state.json",
+    "state_sha256": "85f7ec5b6b8efeba79e971dfb261f3087c7e8a4e6a10a719e80ccaf74ed8f0ff",
+    "status": "TIME_LIMIT",
+    "current_poly": 0,
+    "next_iter": 14,
+    "rows_in_lp": 700000,
+    "completed_polys": [],
+    "complete_t0_recovered": false,
+    "ready_for_sb_instance": false
+  },
+  "sb_lattice_constructed": false,
+  "sb_s1_solver_run": false,
+  "sb_s1_recovered": false,
+  "posthoc_truth_audit_run": false,
+  "checks": {
+    "public_audit_13_of_13_pass": true,
+    "package_references_exact_audit": true,
+    "manifest_hash_chain_exact": true,
+    "all_1024_coordinates_nonempty": true,
+    "candidate_distribution_recomputed": true,
+    "fully_determined_817_recomputed": true,
+    "unknown_207_recomputed": true,
+    "known_bits_2690_recomputed": true,
+    "candidate_log2_recomputed": true,
+    "full_values_match_candidate_singletons": true,
+    "no_private_ta_or_old_t0_inputs": true,
+    "all_stage_processes_exit_zero": true,
+    "ta887_evidence_untouched": true,
+    "blind_t0_explicitly_not_ready": true
+  },
+  "check_count": 14,
+  "all_checks_pass": true,
+  "next_gate": [
+    "完成并独立认证公开输入恢复的完整 4x256 blind t0；不得读取 t0_recovered.npy 或用真值早停。",
+    "由公钥、当前 SB 候选包和合格 blind t0 新建 SB 格实例与 manifest；重新确定维度和预算后再运行求解。"
+  ],
+  "limitations": [
+    "817 是当前 1126 快照的盲完全确定系数数量，不是通用恢复阈值。",
+    "887 档成功仍只属于 TA；当前 SB 候选包不构成完整 s1 恢复。",
+    "off/mask/shift 的 attacker-observable 假设沿用声明威胁模型。"
+  ],
+  "decision": "SB_COEFFICIENT_PACKAGE_VALIDATED_T0_BLOCKED"
+}

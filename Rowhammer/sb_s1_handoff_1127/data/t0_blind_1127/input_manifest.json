@@ -1,0 +1,96 @@
+{
+  "event": "t0_blind_1127_bounded_resume_to_1250000_preregistration",
+  "date": "2026-11-27",
+  "mode": "public_inputs_only_no_truth_early_stop",
+  "private_key_read": false,
+  "existing_t0_candidate_used": false,
+  "allowed_inputs": [
+    "cache_full_public.npz",
+    "ml_dsa_pk.bin",
+    "1150000-row public LP checkpoint"
+  ],
+  "forbidden_inputs": [
+    "ml_dsa_sk.bin",
+    "faulty private keys",
+    "t0_recovered.npy",
+    "true complete s1/s2/t0"
+  ],
+  "source_checkpoint": {
+    "json": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1126\\state.json",
+      "sha256": "609392c1f5dc87bc78153c38e09e38ea3346de21633b5f2e5deae117b35ecd2e",
+      "bytes": 5106
+    },
+    "npz": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1126\\state.npz",
+      "sha256": "693d79bd61fe250a9342017c69d86f581a0827a63c92c58a247b53be506dd994",
+      "bytes": 9204848
+    }
+  },
+  "isolated_checkpoint": {
+    "json": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\state.json",
+      "sha256": "609392c1f5dc87bc78153c38e09e38ea3346de21633b5f2e5deae117b35ecd2e",
+      "bytes": 5106
+    },
+    "npz": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1127\\state.npz",
+      "sha256": "693d79bd61fe250a9342017c69d86f581a0827a63c92c58a247b53be506dd994",
+      "bytes": 9204848
+    }
+  },
+  "public_inputs": {
+    "cache": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_1106\\cache_full_public.npz",
+      "sha256": "97e3c3dac293b09953e676138f02a4d6baa48ffd37a2f8cf05766899ea69bde4",
+      "bytes": 1109403960
+    },
+    "public_key": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\ml_dsa_pk.bin",
+      "sha256": "991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002",
+      "bytes": 1312
+    }
+  },
+  "source_code": {
+    "t0_blind_resume_1127.py": {
+      "path": "C:\\Users\\DELL\\Documents\\kimi\\tasks\\2026-09-08\\16-40-18-b5d7c65d\\h3c-12700\\t0_blind_resume_1127.py",
+      "sha256": "39e85f86e883f86d0ed3f8d3770349698442012194e844f3a0117e1bf8a7f6ed",
+      "bytes": 7734
+    }
+  },
+  "initial_state": {
+    "current_poly": 0,
+    "next_iter": 23,
+    "rows_in_lp": 1150000
+  },
+  "run_config": {
+    "delta": 50000,
+    "max_iters": 25,
+    "target_rows": 1250000,
+    "wall_seconds": 1800,
+    "external_timeout_seconds": 2100,
+    "sample_diameter": false,
+    "sample_deferral_effect": "只推迟提前证书触发；不改变 LP 行、猜测值或迭代计数",
+    "checkpoint_order": "每轮迭代先保存，再进入可选长耗时判定",
+    "automatic_followup": false
+  },
+  "command": "wsl.exe -d Ubuntu -- bash -lc 'cd \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700\" && /usr/bin/time -v -o \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_blind_1127/resume.resource.log\" timeout --signal=TERM --kill-after=30s 2100s /usr/bin/python3 t0_blind_resume_1127.py --cache \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_blind_1106/cache_full_public.npz\" --pk \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/ml_dsa_pk.bin\" --state-prefix \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_blind_1127/state\" --wall-seconds 1800 --delta 50000 --max-iters 25 > \"/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_blind_1127/resume.log\" 2>&1'",
+  "checks": {
+    "source_poly_0": true,
+    "source_next_iter_23": true,
+    "source_json_rows_1150000": true,
+    "source_npz_rows_1150000": true,
+    "source_tilde_256": true,
+    "source_prev_256": true,
+    "no_completed_poly": true,
+    "public_mode": true,
+    "cache_hash_match": true,
+    "pk_hash_match": true,
+    "prior_external_timeout_124": true
+  },
+  "success_criteria": {
+    "review_checkpoint": "完整保存 next_iter=25 且 rows_in_lp=1250000，或如实记录提前停止",
+    "not_a_success_claim": "到达125万行不是t0恢复成功；只有全坐标数值证书合格才可认证单多项式"
+  },
+  "gate": "READY_FOR_ONE_BOUNDED_PUBLIC_T0_REVIEW_RUN"
+}

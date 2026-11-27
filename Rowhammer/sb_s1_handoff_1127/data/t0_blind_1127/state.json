@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "mode": "public_inputs_only_no_truth_early_stop",
+  "private_key_read": false,
+  "existing_t0_candidate_used": false,
+  "cache": "/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/t0_blind_1106/cache_full_public.npz",
+  "cache_sha256": "97e3c3dac293b09953e676138f02a4d6baa48ffd37a2f8cf05766899ea69bde4",
+  "public_key": "/mnt/c/Users/DELL/Documents/kimi/tasks/2026-09-08/16-40-18-b5d7c65d/h3c-12700/ml_dsa_pk.bin",
+  "public_key_sha256": "991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002",
+  "current_poly": 0,
+  "next_iter": 25,
+  "C": 1.0,
+  "has_prev": true,
+  "status": "MAX_ITERS_NEEDS_REVIEW",
+  "completed_polys": [],
+  "poly_hint_counts": {
+    "0": 61594839
+  },
+  "history": [
+    {
+      "poly": 0,
+      "iter": 0,
+      "added": 50000,
+      "rows": 50000,
+      "move": 1000000000.0,
+      "C_after": 4096.0,
+      "seconds": 14.139661312103271
+    },
+    {
+      "poly": 0,
+      "iter": 1,
+      "added": 50000,
+      "rows": 100000,
+      "move": 80.9322115189816,
+      "C_after": 4096.0,
+      "seconds": 27.65901827812195
+    },
+    {
+      "poly": 0,
+      "iter": 2,
+      "added": 50000,
+      "rows": 150000,
+      "move": 51.93948632274669,
+      "C_after": 4096.0,
+      "seconds": 48.719502687454224
+    },
+    {
+      "poly": 0,
+      "iter": 3,
+      "added": 50000,
+      "rows": 200000,
+      "move": 33.88732724912688,
+      "C_after": 4096.0,
+      "seconds": 67.7834095954895
+    },
+    {
+      "poly": 0,
+      "iter": 4,
+      "added": 50000,
+      "rows": 250000,
+      "move": 18.23143748588768,
+      "C_after": 4096.0,
+      "seconds": 89.49893426895142
+    },
+    {
+      "poly": 0,
+      "iter": 5,
+      "added": 50000,
+      "rows": 300000,
+      "move": 21.291966130783365,
+      "C_after": 4096.0,
+      "seconds": 78.47931742668152
+    },
+    {
+      "poly": 0,
+      "iter": 6,
+      "added": 50000,
+      "rows": 350000,
+      "move": 13.666134400847568,
+      "C_after": 4096.0,
+      "seconds": 86.21098113059998
+    },
+    {
+      "poly": 0,
+      "iter": 7,
+      "added": 50000,
+      "rows": 400000,
+      "move": 16.780985559462295,
+      "C_after": 4096.0,
+      "seconds": 106.26883673667908
+    },
+    {
+      "poly": 0,
+      "iter": 8,
+      "added": 50000,
+      "rows": 450000,
+      "move": 9.537239992431864,
+      "C_after": 4096.0,
+      "seconds": 120.89831519126892
+    },
+    {
+      "poly": 0,
+      "iter": 9,
+      "added": 50000,
+      "rows": 500000,
+      "move": 13.75753860875011,
+      "C_after": 4096.0,
+      "seconds": 131.37356448173523
+    },
+    {
+      "poly": 0,
+      "iter": 10,
+      "added": 50000,
+      "rows": 550000,
+      "move": 7.539398342729328,
+      "C_after": 4096.0,
+      "seconds": 147.16928577423096
+    },
+    {
+      "poly": 0,
+      "iter": 11,
+      "added": 50000,
+      "rows": 600000,
+      "move": 7.6071578357119165,
+      "C_after": 4096.0,
+      "seconds": 160.88796019554138
+    },
+    {
+      "poly": 0,
+      "iter": 12,
+      "added": 50000,
+      "rows": 650000,
+      "move": 7.630428493572538,
+      "C_after": 4096.0,
+      "seconds": 181.97311449050903
+    },
+    {
+      "poly": 0,
+      "iter": 13,
+      "added": 50000,
+      "rows": 700000,
+      "move": 5.936484787147606,
+      "C_after": 4096.0,
+      "seconds": 194.67701315879822
+    },
+    {
+      "poly": 0,
+      "iter": 14,
+      "added": 50000,
+      "rows": 750000,
+      "move": 5.697030917381653,
+      "C_after": 4096.0,
+      "seconds": 278.87265253067017
+    },
+    {
+      "poly": 0,
+      "iter": 15,
+      "added": 50000,
+      "rows": 800000,
+      "move": 6.110162050484178,
+      "C_after": 4096.0,
+      "seconds": 318.56378173828125
+    },
+    {
+      "poly": 0,
+      "iter": 16,
+      "added": 50000,
+      "rows": 850000,
+      "move": 5.683661923244358,
+      "C_after": 4096.0,
+      "seconds": 353.32935667037964
+    },
+    {
+      "poly": 0,
+      "iter": 17,
+      "added": 50000,
+      "rows": 900000,
+      "move": 4.26906719615863,
+      "C_after": 1024.0,
+      "seconds": 359.30588603019714
+    },
+    {
+      "poly": 0,
+      "iter": 18,
+      "added": 50000,
+      "rows": 950000,
+      "move": 4.3611679638024725,
+      "C_after": 256.0,
+      "seconds": 391.01917815208435
+    },
+    {
+      "poly": 0,
+      "iter": 19,
+      "added": 50000,
+      "rows": 1000000,
+      "move": 4.915038690774793,
+      "C_after": 64.0,
+      "seconds": 431.10200452804565
+    },
+    {
+      "poly": 0,
+      "iter": 20,
+      "added": 50000,
+      "rows": 1050000,
+      "move": 4.005156909953257,
+      "C_after": 16.0,
+      "seconds": 446.75297951698303
+    },
+    {
+      "poly": 0,
+      "iter": 21,
+      "added": 50000,
+      "rows": 1100000,
+      "move": 2.760933854405266,
+      "C_after": 4.0,
+      "seconds": 490.8453369140625
+    },
+    {
+      "poly": 0,
+      "iter": 22,
+      "added": 50000,
+      "rows": 1150000,
+      "move": 1.479540980463753,
+      "C_after": 1.0,
+      "seconds": 507.7334985733032
+    },
+    {
+      "poly": 0,
+      "iter": 23,
+      "added": 50000,
+      "rows": 1200000,
+      "move": 0.4778462323383792,
+      "C_after": 1.0,
+      "seconds": 293.5246362686157
+    },
+    {
+      "poly": 0,
+      "iter": 24,
+      "added": 50000,
+      "rows": 1250000,
+      "move": 7.083372111083008e-09,
+      "C_after": 1.0,
+      "seconds": 306.997478723526
+    }
+  ],
+  "rows_in_lp": 1250000,
+  "elapsed_seconds_this_run": 622.8076460361481,
+  "last_saved_unix": 1795741736.686841,
+  "sample_diameter_deferred": true
+}

@@ -1,0 +1,64 @@
+{
+  "event": "sb1126_independent_public_key_only_audit",
+  "date": "2026-11-26",
+  "mode": "independent_public_key_only_audit",
+  "private_key_read": false,
+  "ta_coefficient_or_candidate_input_used": false,
+  "existing_t0_candidate_used": false,
+  "original_corrector_called": false,
+  "input_manifest_sha256": "3b6da5c83468bf47b5bf36250cd5945fdaba87a2a76d799f44e744e307f3e346",
+  "inputs": {
+    "s1flips_current_1126.csv": "759668ff20345680e81e85b3e267b4e55d6c036b2470b0082647d52f48e0163e",
+    "ml_dsa_pk.bin": "991cfd3efb3bf4dd611ecaefb28d6c84f7094c080c922b79b56bf1dd0f51d002",
+    "sb_input_1126/base.json": "31397f8931a3d87f3f86216b65a90466bdbe09a22b035e59199d2c5c44706270",
+    "sb_input_1126/expanded.jsonl": "0499746a76b30b3ec15bac43102b1e124d6e2b13edefd75613b99fd45bf4bc19",
+    "sb_input_1126/consensus.json": "1b3eb49caee170777bfb8ce33c3fc7791fe99814d7fe13d5d1aa7f27423f01ea"
+  },
+  "base": {
+    "rows": 2216,
+    "hit_records": 1876,
+    "verified_hit_records": 1876,
+    "miss_records": 340,
+    "unique_coeffs": 1008,
+    "known_bits": 2547,
+    "fully_determined": 750
+  },
+  "expansion": {
+    "records": 340,
+    "hit_records": 206,
+    "candidate_total": 1340,
+    "public_verified_candidates": 1340,
+    "overflow_records": [],
+    "records_with_valid_candidates": 206
+  },
+  "consensus": {
+    "rounds": 2,
+    "unique_coeffs": 1015,
+    "known_bits": 2690,
+    "fully_determined": 817,
+    "new_forced_bits": 143,
+    "contradiction_records": []
+  },
+  "checks": {
+    "frozen_public_input_hash_chain": true,
+    "frozen_code_and_binary_hash_chain": true,
+    "signature_manifest_2216_exact": true,
+    "no_private_or_ta_evaluation_fields": true,
+    "base_row_accounting": true,
+    "base_all_hits_publicly_verified": true,
+    "base_counts_independently_match": true,
+    "expansion_exactly_all_base_misses": true,
+    "all_expanded_candidates_publicly_verified": true,
+    "expansion_no_overflow_or_error": true,
+    "consensus_known_and_full_exact_match": true,
+    "no_cross_batch_contradictions": true,
+    "all_independent_checks_passed_without_failures": true
+  },
+  "check_count": 13,
+  "all_checks_pass": true,
+  "failure_count": 0,
+  "failures": [],
+  "complete_strict_blind_instance_ready": false,
+  "blocking_input": "blind_t0_not_yet_certified",
+  "elapsed_seconds": 29.619062662124634
+}
